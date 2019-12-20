@@ -1,0 +1,1 @@
+See espeak docs and examples, and some commands from here can be used https://developer.amazon.com/en-US/docs/alexa/custom-skills/speech-synthesis-markup-language-ssml-reference.html
