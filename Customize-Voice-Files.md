@@ -1,0 +1,1 @@
+see http://espeak.sourceforge.net/voices.html
