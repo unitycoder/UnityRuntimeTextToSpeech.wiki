@@ -1,9 +1,18 @@
 (haven't tested these, listed just as an reference)
 
+## Windows
+
 ### FREE
 - https://forum.unity.com/threads/text-to-speech-dll-for-windows-desktop.56038/
+- https://chadweisshaar.com/blog/2015/07/02/microsoft-speech-for-unity/
+- http://www.finalmarco.com/2016/01/02/text-speech-unity-5/
+- https://github.com/Gerald-Chuah/Unity-TextToSpeech
 
 ### PAID
 - https://forum.unity.com/threads/rt-voice-run-time-text-to-speech-solution.340046/
 - search TTS https://assetstore.unity.com/?q=TTS&orderBy=0
 - https://github.com/ActiveNick/Unity-Text-to-Speech
+
+
+## Android
+- https://github.com/simplygamedev/UnityTTSEngine
