@@ -14,5 +14,8 @@
 - https://github.com/ActiveNick/Unity-Text-to-Speech
 
 
-## Android
+### Android
 - https://github.com/simplygamedev/UnityTTSEngine
+
+### Arduino
+- https://github.com/jscrane/TTS
