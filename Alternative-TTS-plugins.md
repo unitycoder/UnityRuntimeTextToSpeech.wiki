@@ -16,6 +16,7 @@
 
 ### Android
 - https://github.com/simplygamedev/UnityTTSEngine
+- TTS and STT https://github.com/PingAK9/Speech-And-Text-Unity-iOS-Android
 
 ### Arduino
 - https://github.com/jscrane/TTS
