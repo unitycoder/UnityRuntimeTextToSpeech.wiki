@@ -3,6 +3,7 @@
 ## Windows
 
 ### FREE
+- https://github.com/kurtdekker/UnitySAM
 - https://forum.unity.com/threads/text-to-speech-dll-for-windows-desktop.56038/
 - https://chadweisshaar.com/blog/2015/07/02/microsoft-speech-for-unity/
 - http://www.finalmarco.com/2016/01/02/text-speech-unity-5/
