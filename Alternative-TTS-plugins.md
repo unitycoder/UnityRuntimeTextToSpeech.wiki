@@ -8,6 +8,7 @@
 - https://chadweisshaar.com/blog/2015/07/02/microsoft-speech-for-unity/
 - http://www.finalmarco.com/2016/01/02/text-speech-unity-5/
 - https://github.com/Gerald-Chuah/Unity-TextToSpeech
+- wrapper https://github.com/mastertostar/Csharp-espeak-tts
 
 ### PAID
 - https://forum.unity.com/threads/rt-voice-run-time-text-to-speech-solution.340046/
