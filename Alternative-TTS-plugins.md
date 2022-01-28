@@ -10,6 +10,7 @@
 - https://github.com/Gerald-Chuah/Unity-TextToSpeech
 - wrapper https://github.com/mastertostar/Csharp-espeak-tts
 - https://github.com/voxell-tech/UnityTTS
+- https://github.com/keijiro/UnityRustTts
 
 ### PAID
 - https://forum.unity.com/threads/rt-voice-run-time-text-to-speech-solution.340046/
