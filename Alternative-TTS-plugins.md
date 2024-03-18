@@ -3,6 +3,7 @@
 ## Windows
 
 ### FREE
+- webgl (uses js tts) https://github.com/unitycoder/webgl-js-TTS
 - https://github.com/kurtdekker/UnitySAM
 - https://forum.unity.com/threads/text-to-speech-dll-for-windows-desktop.56038/
 - https://chadweisshaar.com/blog/2015/07/02/microsoft-speech-for-unity/
