@@ -14,6 +14,7 @@
 - https://github.com/keijiro/UnityRustTts
 
 ### PAID
+- https://github.com/mapluisch/OpenAI-Text-To-Speech-for-Unity
 - https://forum.unity.com/threads/rt-voice-run-time-text-to-speech-solution.340046/
 - search TTS https://assetstore.unity.com/?q=TTS&orderBy=0
 - https://github.com/ActiveNick/Unity-Text-to-Speech
