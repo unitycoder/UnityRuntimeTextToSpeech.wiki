@@ -4,6 +4,7 @@
 
 ### FREE
 - https://github.com/nixon-voxell/UnityTTS (fastspeech tensorflow)
+- https://github.com/unitycoder/tiktok-tts-unity (uses webrequest)
 - webgl (uses js tts) https://github.com/unitycoder/webgl-js-TTS
 - https://github.com/kurtdekker/UnitySAM
 - https://forum.unity.com/threads/text-to-speech-dll-for-windows-desktop.56038/
