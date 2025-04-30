@@ -5,7 +5,7 @@
 ### FREE
 - https://github.com/Macoron/piper.unity (Unity3d port of [Piper](https://github.com/rhasspy/piper) text-to-speech (TTS) library)
 - https://github.com/nixon-voxell/UnityTTS (fastspeech tensorflow)
-- https://github.com/unitycoder/tiktok-tts-unity (uses webrequest)
+- https://github.com/unitycoder/tiktok-tts-unity (uses webrequest, unofficial)
 - webgl (uses js tts) https://github.com/unitycoder/webgl-js-TTS
 - https://github.com/kurtdekker/UnitySAM
 - https://forum.unity.com/threads/text-to-speech-dll-for-windows-desktop.56038/
