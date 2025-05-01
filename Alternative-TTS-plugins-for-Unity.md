@@ -23,6 +23,7 @@
 - search TTS https://assetstore.unity.com/?q=TTS&orderBy=0
 - https://github.com/ActiveNick/Unity-Text-to-Speech
 - https://assetstore.unity.com/packages/tools/integration/dislectek-192133
+- https://github.com/Lingotion/lingotion-thespeon-unity (has some free voices?)
 
 
 ### Android
