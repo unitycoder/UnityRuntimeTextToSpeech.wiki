@@ -24,6 +24,7 @@
 - https://github.com/ActiveNick/Unity-Text-to-Speech
 - https://assetstore.unity.com/packages/tools/integration/dislectek-192133
 - https://github.com/Lingotion/lingotion-thespeon-unity (has some free voices?)
+- https://www.readspeaker.com/blog/unity-text-to-speech-plugin/
 
 
 ### Android
