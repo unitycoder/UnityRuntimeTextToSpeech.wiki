@@ -33,3 +33,8 @@
 
 ### Arduino
 - https://github.com/jscrane/TTS
+
+### Online (free for commercial use)
+- https://speechma.com/
+- https://ttsmaker.com/
+- https://rhasspy.github.io/piper-samples/
