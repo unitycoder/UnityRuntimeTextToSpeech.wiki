@@ -34,6 +34,9 @@
 ### Arduino
 - https://github.com/jscrane/TTS
 
+### Python
+- https://github.com/resemble-ai/chatterbox
+
 ### Online (free for commercial use)
 - https://speechma.com/
 - https://ttsmaker.com/
