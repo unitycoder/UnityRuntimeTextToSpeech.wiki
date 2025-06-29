@@ -41,3 +41,4 @@
 - https://speechma.com/
 - https://ttsmaker.com/
 - https://rhasspy.github.io/piper-samples/
+- https://aistudio.google.com/generate-speech *currently has free usage?
