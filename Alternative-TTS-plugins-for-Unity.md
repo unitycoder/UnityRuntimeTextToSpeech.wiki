@@ -16,6 +16,7 @@
 - https://github.com/voxell-tech/UnityTTS
 - https://github.com/keijiro/UnityRustTts
 - https://github.com/unitycoder/UnityRuntimeTextToSpeech (this current repo, uses eSpeak)
+- https://github.com/HardCodeDev777/UnityNeuroSpeech
 
 ### PAID
 - https://github.com/mapluisch/OpenAI-Text-To-Speech-for-Unity
