@@ -4,6 +4,7 @@
 
 ### FREE
 - https://huggingface.co/unity/inference-engine-jets-text-to-speech
+- https://github.com/lookbe/piper-no-espeak-unity-example
 - https://github.com/skykim/piper-unity
 - https://github.com/Macoron/piper.unity (Unity3d port of [Piper](https://github.com/rhasspy/piper) text-to-speech (TTS) library)
 - https://github.com/nixon-voxell/UnityTTS (fastspeech tensorflow)
