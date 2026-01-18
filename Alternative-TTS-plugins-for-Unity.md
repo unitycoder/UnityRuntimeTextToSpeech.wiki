@@ -3,6 +3,8 @@
 ## Windows
 
 ### FREE
+- https://github.com/lookbe/neu-tts-unity
+- https://github.com/lookbe/maya-tts-unity
 - https://github.com/lookbe/neutts-unity-example
 - https://github.com/lookbe/orpheus-tts-unity
 - https://huggingface.co/unity/inference-engine-jets-text-to-speech
