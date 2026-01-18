@@ -3,6 +3,7 @@
 ## Windows
 
 ### FREE
+- https://github.com/lookbe/vyvo-tts-unity
 - https://github.com/lookbe/neu-tts-unity
 - https://github.com/lookbe/maya-tts-unity
 - https://github.com/lookbe/neutts-unity-example
