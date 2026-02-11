@@ -4,6 +4,7 @@
 
 ### FREE
 - https://github.com/ayutaz/uPiper
+- https://github.com/ayutaz/uZipVoice
 - https://github.com/ayutaz/uCosyVoice
 - https://github.com/lookbe/pocket-tts-unity
 - https://github.com/lookbe/vyvo-tts-unity
