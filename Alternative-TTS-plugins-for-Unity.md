@@ -3,6 +3,8 @@
 ## Windows
 
 ### FREE
+- https://github.com/ayutaz/uPiper
+- https://github.com/ayutaz/uCosyVoice
 - https://github.com/lookbe/pocket-tts-unity
 - https://github.com/lookbe/vyvo-tts-unity
 - https://github.com/lookbe/neu-tts-unity
