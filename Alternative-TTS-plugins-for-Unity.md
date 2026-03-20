@@ -48,6 +48,7 @@
 - https://github.com/jscrane/TTS
 
 ### Python
+- https://github.com/KittenML/KittenTTS
 - https://github.com/resemble-ai/chatterbox
 
 ### Online (free for commercial use)
